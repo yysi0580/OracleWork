@@ -1,0 +1,54 @@
+package _02_builder.setter;
+
+public class Subway {
+	private int size;
+	private String bread;
+	private String Size;
+	private String extratopping;
+	private boolean vegetable;
+	private String cheese;
+	private String 
+	
+	@Override
+	public String toString() {
+		return "Subway [size=" + size + ", bread=" + bread + ", Size=" + Size + ", extratopping=" + extratopping
+				+ ", vegetable=" + vegetable + ", cheese=" + cheese + "]";
+	}
+	public int getSize() {
+		return size;
+	}
+	public void setSize(int size) {
+		this.size = size;
+	}
+	public String getBread() {
+		return bread;
+	}
+	public void setBread(String bread) {
+		this.bread = bread;
+	}
+	public String getSize() {
+		return Size;
+	}
+	public void setSize(String size) {
+		Size = size;
+	}
+	public String getExtratopping() {
+		return extratopping;
+	}
+	public void setExtratopping(String extratopping) {
+		this.extratopping = extratopping;
+	}
+	public String getVegetable() {
+		return vegetable;
+	}
+	public void setVegetable(String vegetable) {
+		this.vegetable = vegetable;
+	}
+	public String getCheese() {
+		return cheese;
+	}
+	public void setCheese(String cheese) {
+		this.cheese = cheese;
+	}
+	
+}

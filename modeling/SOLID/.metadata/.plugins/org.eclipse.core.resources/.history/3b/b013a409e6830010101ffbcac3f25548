@@ -1,0 +1,11 @@
+package _02_builder.setter;
+
+public class Subway {
+	private int size;
+	private String bread;
+	private String Size;
+	private String extratopping;
+	private String vegetable;
+	private String cheese;
+	
+}

@@ -1,0 +1,26 @@
+package _02_builder.constructor;
+
+public class SubwayRun {
+
+	public static void main(String[] args) {
+		Subway menu1 = new Subway();
+		menu1.setSize(15);
+		menu1.setBread("허니오트");
+		menu1.setCheese("모짜렐라");
+		menu1.setExtratopping("아보카도");
+		menu1.setSource("핫칠리");
+		menu1.setVegetable(true);
+		System.out.println(menu1);
+
+		Subway menu2 = new Subway();
+		menu1.setSize(15);
+		menu1.setBread("허니오트");
+		menu1.setCheese("모짜렐라");
+		menu1.setExtratopping("아보카도");
+		menu1.setSource("핫칠리");
+		menu1.setVegetable(false);
+		
+		
+	}
+
+}

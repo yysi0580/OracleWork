@@ -1,0 +1,30 @@
+package _07_dip;
+
+class pat{
+	PetInterface petInter;
+}
+
+class Cat implements PetInterface{
+
+	@Override
+	public String toString() {
+		return "고양이";
+	}
+	
+}
+class Dog implements PetInterface{
+
+	@Override
+	public String toString() {
+		return "강아지";
+	}
+	
+}
+public class PetRun {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

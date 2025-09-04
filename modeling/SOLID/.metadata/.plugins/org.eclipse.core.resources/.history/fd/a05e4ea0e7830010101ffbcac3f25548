@@ -1,0 +1,12 @@
+package _01_factory;
+
+public class Product {
+private String name;
+private int price;
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

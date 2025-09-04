@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="_01_ocp.SoundPlayer"/>
+    <fullyQualifiedTypeName name="_02_ocp.SoundPlayer"/>
+    <fullyQualifiedTypeName name="_02_ocp.PlayInterface"/>
+    <fullyQualifiedTypeName name="_02_ocp.Wav"/>
+    <fullyQualifiedTypeName name="_02_ocp.Flac"/>
+    <fullyQualifiedTypeName name="_02_lsp.Cat"/>
+    <fullyQualifiedTypeName name="_02_lsp.WhiteCat"/>
+    <fullyQualifiedTypeName name="_02_lsp.BlackCat"/>
+    <fullyQualifiedTypeName name="_04_isp.Car"/>
+    <fullyQualifiedTypeName name="_05_isp.AmbulanceCar"/>
+    <fullyQualifiedTypeName name="java.lang.Override"/>
+    <fullyQualifiedTypeName name="_06_notDip.Hamster"/>
+    <fullyQualifiedTypeName name="java.lang.ProcessHandle"/>
+    <fullyQualifiedTypeName name="_07_dip.PetInterface"/>
+    <fullyQualifiedTypeName name="_06_notDip.Pet"/>
+    <fullyQualifiedTypeName name="java.lang.String"/>
+    <fullyQualifiedTypeName name="_01_factory.ProductFactory"/>
+    <fullyQualifiedTypeName name="_01_factory.Product"/>
+    <fullyQualifiedTypeName name="_02_builder.setter.Subway"/>
+    <fullyQualifiedTypeName name="_02_builder.builder.copy.SubwayBuilder"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="_03_observer.Subject"/>
+    <fullyQualifiedTypeName name="_03_observer.ConcreteSubject"/>
+</qualifiedTypeNameHistroy>

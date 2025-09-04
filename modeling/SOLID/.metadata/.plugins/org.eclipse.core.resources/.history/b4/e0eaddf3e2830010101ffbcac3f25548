@@ -1,0 +1,10 @@
+package _01_factory;
+
+public class ProductRun {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

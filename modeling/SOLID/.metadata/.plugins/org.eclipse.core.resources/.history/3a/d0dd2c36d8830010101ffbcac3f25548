@@ -1,0 +1,29 @@
+package _04_isp;
+
+class Sedan implements Car {
+
+	@Override
+	public void drive() {System.out.println("운행중");}
+	@Override
+	public void turnLeft() {}
+	@Override
+	public void turnRight() {}
+	@Override
+	public void stop() {}
+	@Override
+	public void water() {}
+	@Override
+	public void patientTransport() {}
+	@Override
+	public void siren() {}
+	
+}
+
+public class CarRun {
+
+	public static void main(String[] args) {
+		
+
+	}
+
+}

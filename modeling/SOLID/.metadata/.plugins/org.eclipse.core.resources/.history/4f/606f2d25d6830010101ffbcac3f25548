@@ -1,0 +1,10 @@
+package _02_lsp;
+
+public class LspRun {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
